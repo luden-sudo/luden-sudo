@@ -91,7 +91,7 @@ function areas(t) {
     ["web", "Web apps", "Apps web", "Next.js · Supabase"],
     ["desktop", "Desktop tools", "Herramientas", "Python · Tkinter"],
     ["block", "Minecraft", "Plugins", "Java · Spigot · Paper"],
-    ["chain", "On-chain", "Solana", "TypeScript · Rust"],
+    ["chain", "On-chain", "Solana", "TypeScript"],
   ];
   const body = cards
     .map(([icon, en, es, stack], i) => {
