@@ -40,9 +40,9 @@
 
 ## Stack
 
-<img src="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,supabase,vercel&theme=dark" alt="TypeScript, Next.js, React, Node.js, Supabase, Vercel" />
+<img src="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,supabase&theme=dark" alt="TypeScript, Next.js, React, Node.js, Supabase" />
 
-<img src="https://skillicons.dev/icons?i=py,java,git,github&theme=dark" alt="Python, Java, Git, GitHub" />
+<img src="https://skillicons.dev/icons?i=py,java,git,github,vercel&theme=dark" alt="Python, Java, Git, GitHub, Vercel" />
 
 <img src="https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white" alt="Solana" /> <img src="https://img.shields.io/badge/Spigot%20%2F%20Paper-F7CF0D?style=flat-square&logoColor=black" alt="Spigot / Paper" />
 
